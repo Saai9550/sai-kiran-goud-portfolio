@@ -1,20 +1,29 @@
-# Sai Kiran Goud — Portfolio
+# Sai Kiran Goud: portfolio
 
-A responsive, premium dark monochrome personal portfolio built with plain HTML and CSS.
+Plain HTML, CSS and JavaScript. No build step.
 
-## Files
-- `index.html` — complete website (HTML, CSS and JavaScript in one file)
+    index.html
+    assets/style.css
+    assets/script.js
+    assets/resume.pdf    <- add this
+    assets/profile.png   <- add this (cut-out photo, transparent background)
+    assets/logos/        <- optional: amazon, nykaa, tatacliq, flipkart, myntra (.png)
 
-## Run locally
-Open `index.html` in any modern browser.
+## Add or replace your resume or photo
+Upload the file into `assets/` with exactly that name (lowercase). No code changes.
+Without a resume, the button reads "Request resume". Without a photo, initials show.
 
-## Publish with GitHub
-1. Open your repository: https://github.com/Saai9550/sai-kiran-goud-portfolio
-2. Click **Add file** → **Upload files**.
-3. Upload `index.html` and `README.md` from this folder.
-4. Click **Commit changes**.
+## Upload to GitHub
+1. Unzip on your computer.
+2. Open https://github.com/Saai9550/sai-kiran-goud-portfolio
+3. Keep a copy of the old site: Code > Download ZIP.
+4. Add file > Upload files. Drag in `index.html`, `README.md` and the `assets` folder. Commit.
 
-## Publish with GitHub Pages
-In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
+## Deploy on Vercel
+A linked repository redeploys on commit. In project settings use Framework Preset "Other",
+no build command, and the repository root as Root Directory. If the old site used a framework
+(there is a package.json), delete the old files first.
 
-Live Vercel site: https://sai-kiran-goud-portfolio.vercel.app/
+## Notes
+- The contact form opens the visitor's email app; it does not send from the site.
+- The download button appears only over http(s), not when index.html is opened from disk.
